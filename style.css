@@ -1,0 +1,475 @@
+/* Copyright 2025 created by JarruCoder and don't use my css for your production */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+html {
+    overflow-y: auto;
+}
+
+body{
+    width: 100%;
+    overflow: hidden;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    padding: 20px 40px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav .brand img {
+    width: 20px;
+}
+
+nav .brand {
+    font-size: 30px;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    opacity: 1;
+    flex-wrap: wrap;
+}
+
+.links a {
+    color: black;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    opacity: 1;
+}
+
+.links a:hover {
+    color: #B9FF66;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.links .rfaq {
+    background-color: transparent;
+    border: 2px solid #00000066;
+    border-radius: 8px;
+    padding: 15px 25px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    opacity: 1;
+}
+
+.links .rfaq:hover {
+    background-color: #B9FF66;
+    transition: all 0.3s ease-in-out;
+}
+
+.hero {
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.hero .left {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hero .right {
+    width: 50%;
+    display: flex;
+    justify-content: right;
+}
+
+
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 400;
+    width: 80%;
+}
+
+.bac {
+    background-color: #111;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    width: 200px;
+}
+
+.bac:hover {
+    background-color: #B9FF66;
+    color: #111;
+    transition: all 0.3s ease-in-out;
+}
+
+.cursorA,
+.cursorB {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.cursorA {
+    background-color: #B9FF66;
+    box-shadow: 0px 0px 10px #01010158;
+}
+
+.cursorB {
+    border: 6px solid #B9FF66;
+    box-shadow: 0px 0px 10px #01010158;
+}
+
+.cursorA {
+    z-index: 999;
+}
+
+.cursorB {
+    z-index: 998;
+}
+
+.clients {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 40px;
+}
+
+.clients img {
+    width: 200px;
+    filter: grayscale(100%);
+}
+
+.services {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding: 20px 40px;
+}
+
+.services .line {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.services .line {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+.h {
+    font-size: 28px;
+    background-color: #B9FF66;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+.h-s {
+    font-size: 20px;
+    background-color: #B9FF66;
+    padding: 2px 10px;
+    border-radius: 8px;
+}
+
+.services .line p {
+    width: 800px;
+    font-size: 18px;
+}
+
+.cards1,
+.cards2,
+.cards3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 20px;
+    border-bottom: 5px solid black;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    width: 45%;
+    height: auto-fit;
+}
+
+.cards .card .left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* background-color: red; */
+    height: 100px;
+}
+
+.grey {
+    background-color: #F3F3F3;
+}
+
+.green {
+    background-color: #B9FF66;
+}
+
+.cards a {
+    color: black;
+    text-decoration: none;
+}
+
+.services .fp {
+    background-color: #F3F3F3;
+    padding: 20px 50px;
+    border-radius: 20px;
+    border-bottom: 5px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.services .fp .left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+}
+
+.services .fp h2 {
+    font-size: 48px;
+}
+
+.services .fp p {
+    font-size: 22px;
+}
+
+.services .fp .bac {
+    width: 300px;
+    padding: 20px 25px;
+    font-size: 20px;
+}
+
+.services .fp .right img {
+    width: 330px;
+}
+
+.services .fp .right {
+    width: 50%;
+    display: flex;
+    justify-content: right;
+}
+
+.contact {
+    padding: 20px 40px;
+}
+
+.contact .line {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+    height: 100px;
+    align-items: center;
+}
+
+.contact .line .h {
+    height: 50px;
+}
+
+.contact .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F3F3F3;
+}
+
+.contact .form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 60px;
+    border-radius: 20px;
+    width: 50%;
+}
+
+.contact form input,
+.contact form textarea {
+    padding: 15px;
+    border: 2px solid #00000066;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.contact form input:focus,
+.contact form textarea:focus {
+    border-color: #B9FF66;
+}
+
+textarea {
+    resize: none;
+}
+
+.contact form .radio-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.contact form label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact form input[type="radio"] {
+    appearance: none;
+    width: 30px;
+    height: 30px;
+    border: 2px solid #00000066;
+    border-radius: 50%;
+    padding: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.contact form input[type="radio"]:checked {
+    border-color: black;
+    background-color: white;
+}
+
+.contact form input[type="radio"]:checked::after {
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: #B9FF66;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.contact form button[type="submit"] {
+    background-color: #111;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    font-size: 16px;
+}
+
+.contact form button[type="submit"]:hover {
+    background-color: #B9FF66;
+    color: #111;
+}
+
+.contact .flex .right {
+    display: flex;
+    justify-content: right;
+    width: 50%;
+}
+
+footer {
+    background-color: #191A23;
+    color: white;
+    padding: 30px 50px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+/* Media Querys */
+@media screen and (max-width: 1041px) {
+
+    .cursorA,
+    .cursorB {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 858px) {
+    nav {
+        justify-content: center;
+    }
+
+    .links {
+        justify-content: center;
+    }
+
+    .hero .left,
+    .hero .right {
+        width: 100%;
+    }
+
+    .hero .right {
+        justify-content: center;
+    }
+
+    .card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .services .fp .left,
+    .services .fp .right {
+        width: 100%;
+    }
+
+    .services .fp .left h2 {
+        font-size: 34px;
+    }
+
+    .services .fp .left p {
+        font-size: 20px;
+    }
+
+    .services .fp .left .bac {
+        width: 100%;
+        font-size: 18px;
+        padding: 5px 10px;
+    }
+
+    .services .fp .right img {
+        width: 200px;
+    }
+
+    .contact .flex .form {
+        padding: 12px;
+        width: 100%;
+    }
+
+    .contact .flex .right {
+        display: none;
+    }
+}
